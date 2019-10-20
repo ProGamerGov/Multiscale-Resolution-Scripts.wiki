@@ -11,6 +11,8 @@ Creator: vic8760
 
 - SF-DELTA-G7: https://pastebin.com/0WsL8fnQ, https://www.reddit.com/r/deepdream/comments/c66bpa/sfdeltag7_script_release_improved_optimization_2x/
 
+- Uni8: https://pastebin.com/xmhRGRc8, https://www.reddit.com/r/deepdream/comments/8vuv5u/the_stanford_campus_uni8_script_prototype/
+
 
 Creator: bododge
 
