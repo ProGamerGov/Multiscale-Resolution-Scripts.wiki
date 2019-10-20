@@ -1,6 +1,8 @@
 ---
 
-Below are links to other user created multiscale resolution/multiscale generation scripts, meant for style transfer: 
+Below are links to other user created multiscale resolution/multiscale generation scripts, meant for style transfer.
+
+Some modification may be required for scripts originally meant for neural-style if used with neural-style-pt, and vice versa. 
 
 
 ---
