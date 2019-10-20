@@ -1,6 +1,10 @@
 Welcome to the Multiscale-Resolution-Scripts wiki!
 
 
-- [Other User Created Multiscale Generation Scripts](https://github.com/ProGamerGov/Multiscale-Resolution-Scripts/wiki/Bash-Scripts)
+- [Other User Created Multiscale Generation Bash Scripts](https://github.com/ProGamerGov/Multiscale-Resolution-Scripts/wiki/Bash-Scripts)
 
 - [Multiscale Generation Scripts From the neural-tools Wiki](https://github.com/ProGamerGov/Neural-Tools)
+
+- [neural-style-pt's include example scripts](https://github.com/ProGamerGov/neural-style-pt/tree/master/examples/scripts)
+
+- [neural-style's include example script](https://github.com/jcjohnson/neural-style/blob/master/examples/multigpu_scripts/starry_stanford.sh)
