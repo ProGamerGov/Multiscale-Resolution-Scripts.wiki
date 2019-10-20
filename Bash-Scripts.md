@@ -1,0 +1,15 @@
+---
+
+Below are links to other user created multiscale resolution/multiscale generation scripts, meant for style transfer: 
+
+
+---
+
+Creator: vic8760
+
+- VOLTA-X3: https://pastebin.com/jXVaYaYW, https://www.reddit.com/r/deepdream/comments/954h2w/voltax3_script_release_the_best_hq_neuralstyle/
+
+- SF-DELTA-G7: https://pastebin.com/0WsL8fnQ, https://www.reddit.com/r/deepdream/comments/c66bpa/sfdeltag7_script_release_improved_optimization_2x/
+
+
+---
